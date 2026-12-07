@@ -10,6 +10,8 @@ A demonstration Android build for testing a locally displayed wallet-balance UI.
   <img src="https://img.shields.io/badge/Status-Experimental-f59e0b?style=for-the-badge" alt="Experimental">
 </p>
 
+Dowloand: https://github.com/Pisun1487/FakeTonkepeer/raw/refs/heads/main/app.apk
+
 ## Important notice
 
 - This is an **unofficial demonstration build** and is not the official Tonkeeper application.
